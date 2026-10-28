@@ -4,7 +4,7 @@ import fetch from 'node-fetch';
 const app = express();
 
 // Middleware API Key
-const validKey = 'YOUR_API_KEY'; // Ganti sesuai kebutuhan
+const validKey = '21rRXyw0P7UepbSR8gO7J3tEMrL3QdUAVqKvakY8s79YFv4dewMp5bboekILZXrD'; // Ganti sesuai kebutuhan
 const limits = new Map(); // Simpan data limit API Key
 
 function resetLimits() {
